@@ -5,15 +5,15 @@ export default function Cta() {
   const infos = [
     {
       icon: <Tv className="w-6 h-6 text-purple-600" />,
-      text: "+11 450 chaînes TV",
+      text: "+12 000 chaînes TV",
     },
     {
       icon: <Film className="w-6 h-6 text-purple-600" />,
-      text: "+67 400 films",
+      text: "+65 000 films",
     },
     {
       icon: <Ticket className="w-6 h-6 text-purple-600" />,
-      text: "+10 800 séries",
+      text: "+12 000 séries",
     },
     {
       icon: <Monitor className="w-6 h-6 text-purple-600" />,

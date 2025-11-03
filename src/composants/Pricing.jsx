@@ -9,9 +9,9 @@ export default function Pricing() {
       desc: "Idéal pour découvrir le service",
       price: "80",
       details: [
-        "+ 11 450 chaînes tv",
-        "+ 67 400 films",
-        "+ 10 800 séries",
+        "+ 12 000 chaînes tv",
+        "+ 65 000 films",
+        "+ 12 000 séries",
         "Accès de 1 an sur smart tv, tablette et téléphone",
       ],
       popular: false,
@@ -22,11 +22,11 @@ export default function Pricing() {
     {
       name: "PACK FULL",
       desc: "Notre offre la plus complète",
-      price: "160",
+      price: "130",
       details: [
-        "+ 11 450 chaînes tv",
-        "+ 67 400 films",
-        "+ 10 800 séries",
+        "+ 12 000 chaînes tv",
+        "+ 65 000 films",
+        "+ 12 000 séries",
         "2 Accès de 1 an ou 1 accès de 2 ans",
         "Une clé HDMI transportable",
       ],
@@ -38,11 +38,11 @@ export default function Pricing() {
     {
       name: "PACK DUO",
       desc: "Pour partager en famille",
-      price: "130",
+      price: "120",
       details: [
-        "+ 11 450 chaînes tv",
-        "+ 67 400 films",
-        "+ 10 800 séries",
+        "+ 12 000 chaînes tv",
+        "+ 65 000 films",
+        "+ 12 000 séries",
         "Accès de 1 an sur smart tv, tablette et téléphone",
         "Clé HDMI incluse",
       ],
@@ -51,6 +51,7 @@ export default function Pricing() {
       buttonStyle:
         "border border-white/60 text-white/90 hover:bg-white/10 transition-all",
     },
+  
   ];
 
   return (

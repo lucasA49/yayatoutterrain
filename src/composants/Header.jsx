@@ -12,11 +12,11 @@ export default function Header() {
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-10 py-4">
         {/* === Logo === */}
         <div className="flex items-center gap-2 cursor-pointer">
-          <div className="bg-yellow-400 text-black font-bold rounded-full w-7 h-7 flex items-center justify-center">
+          {/* <div className="bg-yellow-400 text-black font-bold rounded-full w-7 h-7 flex items-center justify-center">
             S
-          </div>
+          </div> */}
           <span className="text-white font-semibold text-xl">
-            La<span className="text-yellow-400">Signature</span>
+            YAYA<span className="text-yellow-400"> Tout Terrain</span>
           </span>
         </div>
 
