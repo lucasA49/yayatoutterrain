@@ -1,4 +1,3 @@
-// src/composants/Content.jsx
 import React, { useState } from "react";
 import { Monitor, Smartphone, Laptop, TabletSmartphone } from "lucide-react";
 
@@ -7,71 +6,34 @@ export default function Content() {
 
   const catalog = {
     films: [
-      {
-        title: "Ant-Man",
-        img: "/antman.jpg",
-      },
-      {
-        title: "Guardians of the Galaxy",
-        img: "/GuardiansoftheGalaxy.jpg",
-      },
-      {
-        title: "Les Éternels",
-        img: "/Éternels.jpg",
-      },
-      {
-        title: "Black Panther",
-        img: "/blackpanther.jpg",
-      },
+      { title: "Harry Potter", img: "/harryp.jpg" },
+      { title: "F1", img: "/flmf1.jpeg" },
+      { title: "Jurassic World", img: "/jura.jpg" },
+      { title: "Black Panther", img: "/blackpanther.jpg" },
     ],
     series: [
-      {
-        title: "Breaking Bad",
-        img: "/breakingbad.jpg",
-      },
-      {
-        title: "Stranger Things",
-        img: "/stranger.jpg",
-      },
-      {
-        title: "The witcher",
-        img: "/witcher.jpg",
-      },
-      {
-        title: "Game of Thrones",
-        img: "/gameof.jpg",
-      },
+      { title: "Breaking Bad", img: "/breakingbad.jpg" },
+      { title: "Kara Sevda", img: "/kara.jpg" },
+      { title: "SnowFall", img: "/snowfall.jpg" },
+      { title: "Game of Thrones", img: "/gameof.jpg" },
     ],
     sports: [
-      {
-        title: "Football",
-        img: "/foot.png",
-      },
-      {
-        title: "Basketball",
-        img: "/basket.png",
-      },
-      {
-        title: "Tennis",
-        img: "/tennis.png",
-      },
-      {
-        title: "F1",
-        img: "/f1.png",
-      },
+      { title: "Football", img: "/foot.png" },
+      { title: "Basketball", img: "/basket.png" },
+      { title: "Tennis", img: "/tennis.png" },
+      { title: "F1", img: "/f1.png" },
     ],
   };
 
   return (
-    <section  id="contenu" className="py-24 bg-gray-50 text-center">
+    <section id="contenu" className="py-24 bg-gray-50 text-center">
       <div className="max-w-6xl mx-auto px-6">
         {/* === Titre principal === */}
         <h2 className="text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-yellow-500 mb-3">
           Un catalogue riche et varié
         </h2>
         <p className="text-gray-500 mb-10">
-          Des milliers d’heures de contenu disponible en streaming HD sur tous
-          vos appareils.
+          Un mélange unique d’anciens et de nouveaux films et séries.
         </p>
 
         {/* === Boutons filtres === */}
@@ -116,11 +78,37 @@ export default function Content() {
           ))}
         </div>
 
+        {/* === Défilement continu des chaînes (avec bande autour) === */}
+        <div className="mb-12 w-[80%] md:w-[60%] mx-auto">
+          {/* Bande/contour externe */}
+          <div className="rounded-full p-[2px] bg-gradient-to-r from-purple-300/50 to-white/40 shadow-sm">
+            {/* Capsule interne */}
+            <div className="bg-white/10 backdrop-blur-sm rounded-full overflow-hidden border border-purple-200/40">
+              <div className="flex items-center gap-8 animate-marquee whitespace-nowrap text-purple-700 text-xs md:text-sm py-2 px-4 font-medium">
+                <span>Netflix</span>
+                <span>Prime Video</span>
+                <span>Disney+</span>
+                <span>beIN Sports</span>
+                <span>Canal+</span>
+                <span>Apple TV+</span>
+                <span>OCS</span>
+                <span>HBO Max</span>
+                <span>Paramount+</span>
+                <span>Starzplay</span>
+                <span>ADN</span>
+                <span>RMC Sports</span>
+                <span>Dazn</span>
+                <span>Prime Video</span>
+              </div>
+            </div>
+          </div>
+        </div>
         {/* === Section compatibilité === */}
         <div className="text-center">
           <h3 className="text-purple-600 font-semibold mb-6 text-lg">
             Compatible avec tous vos appareils
           </h3>
+
           <div className="flex flex-wrap justify-center gap-10 text-gray-700">
             <div className="flex items-center gap-3">
               <div className="bg-purple-50 p-3 rounded-full">
@@ -152,7 +140,6 @@ export default function Content() {
           </div>
         </div>
       </div>
-      
     </section>
   );
 }

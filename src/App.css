@@ -18,8 +18,8 @@
     transform: translateX(-50%);
   }
 }
-
 .animate-marquee {
   display: inline-flex;
-  animation: marquee 18s linear infinite;
+  /* min-width: 00%; */
+  animation: marquee 25s linear infinite;
 }
